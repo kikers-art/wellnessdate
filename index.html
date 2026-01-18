@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wellness Date Generator – Experiencias Wellness en Valencia</title>
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tipografía elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+  </style>
+</head>
+
+<body class="bg-neutral-50 text-neutral-800">
+
+<!-- ================= HERO ================= -->
+<section class="relative min-h-screen flex items-center justify-center">
+  <div class="absolute inset-0">
+    <img 
+      src="https://www.freepik.es/foto-gratis/pareja-tomando-bano-dia-san-valentin_6411998.htm#fromView=image_search_similar&page=1&position=45&uuid=c877a391-6f9f-4f5c-b54f-b6fc255e76c1&query=Spa+pareja+"
+      alt="Wellness experience"
+      class="w-full h-full object-cover"
+    />
+    <div class="absolute inset-0 bg-black/50"></div>
+  </div>
+
+  <div class="relative z-10 max-w-4xl px-6 text-center text-white">
+    <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+      The perfect wellness experience<br>
+      <span class="italic font-normal">for this moment</span>
+    </h1>
+
+    <p class="text-lg md:text-xl text-neutral-200 mb-8">
+      We generate personalized wellness dates in Valencia based on your mood, budget and intention.
+      No guessing. No disappointment.
+    </p>
+
+    <a href="#form"
+       class="inline-block bg-white text-neutral-900 px-8 py-4 rounded-full font-medium hover:bg-neutral-100 transition">
+      Generate my wellness date
+    </a>
+  </div>
+</section>
+
+<!-- ================= VALUE PROPOSITION ================= -->
+<section class="py-20 px-6 max-w-6xl mx-auto">
+  <div class="grid md:grid-cols-3 gap-12 text-center">
+    <div>
+      <h3 class="text-xl font-semibold mb-3">Emotion-first</h3>
+      <p class="text-neutral-600">
+        We start from how you want to feel, not from a list of treatments.
+      </p>
+    </div>
+    <div>
+      <h3 class="text-xl font-semibold mb-3">Curated quality</h3>
+      <p class="text-neutral-600">
+        Carefully selected wellness experiences with high standards.
+      </p>
+    </div>
+    <div>
+      <h3 class="text-xl font-semibold mb-3">Perfect for couples</h3>
+      <p class="text-neutral-600">
+        Designed for shared moments, celebrations and meaningful pauses.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="bg-white py-20 px-6">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+    
+    <div>
+      <h2 class="text-3xl md:text-4xl font-semibold mb-6">
+        How Wellness Date Generator works
+      </h2>
+
+      <ol class="space-y-4 text-neutral-700">
+        <li><strong>1.</strong> Tell us who you’re going with and how you feel.</li>
+        <li><strong>2.</strong> Choose your budget and timing.</li>
+        <li><strong>3.</strong> We create a tailored wellness plan in Valencia.</li>
+        <li><strong>4.</strong> Enjoy a stress-free, meaningful experience.</li>
+      </ol>
+    </div>
+
+    <div class="rounded-2xl overflow-hidden shadow-lg">
+      <img 
+        src="https://www.freepik.es/foto-gratis/mujer-joven-terapia-piedras_866099.htm#fromView=image_search_similar&page=1&position=12&uuid=d3e87a7c-1064-4fb5-bc38-92c768e6366c&query=Spa"
+        alt="Spa relaxation"
+        class="w-full h-full object-cover"
+      />
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="py-20 px-6 max-w-6xl mx-auto">
+  <h2 class="text-3xl md:text-4xl text-center font-semibold mb-12">
+    Designed for moments that matter
+  </h2>
+
+  <div class="grid md:grid-cols-3 gap-6">
+    <img class="rounded-xl object-cover h-72 w-full"
+         src="https://www.freepik.es/foto-gratis/cerca-joven-pareja-tomando-bano_19864729.htm#fromView=image_search_similar&page=3&position=1&uuid=c877a391-6f9f-4f5c-b54f-b6fc255e76c1&query=Spa+pareja+" />
+    <img class="rounded-xl object-cover h-72 w-full"
+         src="https://www.freepik.es/foto-gratis/mujeres-que-tienen-tratamientos-belleza-sauna_21796185.htm#fromView=image_search_similar&page=1&position=14&uuid=58711301-aa78-458a-94d6-a79e84d58ce3&query=Spa+chicas" />
+    <img class="rounded-xl object-cover h-72 w-full"
+         src="https://www.freepik.es/foto-gratis/mujer-joven-terapia-piedras_866099.htm#fromView=image_search_similar&page=1&position=12&uuid=d3e87a7c-1064-4fb5-bc38-92c768e6366c&query=Spa" />
+  </div>
+</section>
+
+<!-- ================= CONTACT FORM ================= -->
+<section id="form" class="bg-neutral-900 text-white py-20 px-6">
+  <div class="max-w-xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-semibold text-center mb-6">
+      Generate your wellness date
+    </h2>
+    <p class="text-neutral-300 text-center mb-10">
+      Tell us what you’re looking for and we’ll contact you with a personalized proposal.
+    </p>
+
+    <!-- 
+      FORM ACTION:
+      Currently using mailto to ensure it works.
+      Replace action with your endpoint when available.
+      Example:
+      action="https://formspree.io/f/XXXX"
+    -->
+    <form 
+      action="mailto:e.rosaleny@gmail.com"
+      method="POST"
+      enctype="text/plain"
+      class="space-y-6">
+
+      <input type="text" name="Name" placeholder="Your name"
+             required
+             class="w-full px-4 py-3 rounded-md text-neutral-900"/>
+
+      <input type="email" name="Email" placeholder="Your email"
+             required
+             class="w-full px-4 py-3 rounded-md text-neutral-900"/>
+
+      <select name="Mood"
+              class="w-full px-4 py-3 rounded-md text-neutral-900">
+        <option>How do you want to feel?</option>
+        <option>Relaxed</option>
+        <option>Reconnected</option>
+        <option>Celebrating</option>
+        <option>Disconnected from stress</option>
+      </select>
+
+      <textarea name="Message"
+                rows="4"
+                placeholder="Tell us a bit more (optional)"
+                class="w-full px-4 py-3 rounded-md text-neutral-900"></textarea>
+
+      <button type="submit"
+              class="w-full bg-white text-neutral-900 py-4 rounded-full font-medium hover:bg-neutral-100 transition">
+        Send my request
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-neutral-950 text-neutral-400 py-8 text-center text-sm">
+  © 2026 Wellness Date Generator · Valencia · Contact: e.rosaleny@gmail.com
+</footer>
+
+</body>
+</html>
